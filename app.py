@@ -63,7 +63,7 @@ col1, col2 = st.columns(2)
 
 with col1:
     qty_options = [100,200,300,400,500, 800, 900, 1000, 2000, 3000, 4000, 5000]
-    qty = st.selectbox("Quantity:", options=qty_options, index=3) # Defaults to 1000
+    qty = st.selectbox("Quantity:", options=qty_options, index=7) # Defaults to 1000
 
 with col2:
     buy_price = st.number_input("Buy Price (₹):", min_value=0.01, value=100.00, step=1.0)
